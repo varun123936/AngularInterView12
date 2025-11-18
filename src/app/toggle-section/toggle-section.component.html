@@ -1,0 +1,9 @@
+<label>
+  <input type="checkbox" [(ngModel)]="showDetails" />
+  Show Additional Details
+</label>
+
+<div *ngIf="showDetails" class="details-box">
+  <h3>Additional Information</h3>
+  <p>This section is visible only when the checkbox is checked.</p>
+</div>

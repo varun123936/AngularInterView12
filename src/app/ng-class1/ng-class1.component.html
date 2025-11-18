@@ -1,0 +1,7 @@
+<ul *ngFor="let user of users;">
+    <li (click)="selectUser(user)"
+    [ngClass]="{'selected-user':user===selectedUser}"
+    >{{user}}</li>
+</ul>
+<br>
+{{selectedUser}}

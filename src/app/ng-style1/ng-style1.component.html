@@ -1,0 +1,4 @@
+<ul *ngFor="let task of tasks;">
+    <li [ngStyle]="{'background-color':task.status==='completed'?'lightgreen':
+    task.status==='pending'?'lightcoral':'lightyellow'}">{{task.name}}</li>
+</ul>
